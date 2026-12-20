@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PortalTab — Cross-Window Physics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="world"></canvas>
+
+  <div id="portal-left" class="portal-glow left"></div>
+  <div id="portal-right" class="portal-glow right"></div>
+
+  <aside class="hud">
+    <div class="hud-row">
+      <span class="label">WINDOW ID:</span>
+      <code id="win-id">...</code>
+    </div>
+    <div class="hud-row">
+      <span class="label">STATUS:</span>
+      <span id="peer-status" class="badge disconnected">SOLO (WAITING FOR PEER)</span>
+    </div>
+    <div class="hud-row">
+      <span class="label">PORTAL SIDE:</span>
+      <span id="portal-side">NONE</span>
+    </div>
+    <p class="hint">Click & drag anywhere to flick the ball.</p>
+    <button id="reset-btn" type="button">Reset / Spawn Ball</button>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>

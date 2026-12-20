@@ -4,8 +4,8 @@ A two-window physics sandbox built with pure Vanilla HTML, CSS, and JavaScript. 
 
 ## Live Demo & Screenshot
 
-* **Live Demo:** https://github.io
-* **Screenshot:**
+* **Live Demo:** https://winbycode-git.github.io/portaltab/
+* **Screenshot:** 
 
 ![PortalTab Demo](./screenshot.png)
 

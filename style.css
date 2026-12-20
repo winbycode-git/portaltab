@@ -1,0 +1,121 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  user-select: none;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #0d1117;
+  color: #e6edf3;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+canvas {
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  cursor: grab;
+}
+
+canvas:active {
+  cursor: grabbing;
+}
+
+.portal-glow {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 8px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+}
+
+.portal-glow.left {
+  left: 0;
+  background: linear-gradient(90deg, #00f5d4, transparent);
+  box-shadow: 0 0 24px 6px rgba(0, 245, 212, 0.7);
+}
+
+.portal-glow.right {
+  right: 0;
+  background: linear-gradient(270deg, #00f5d4, transparent);
+  box-shadow: 0 0 24px 6px rgba(0, 245, 212, 0.7);
+}
+
+.portal-glow.active {
+  opacity: 1;
+}
+
+.hud {
+  position: fixed;
+  top: 16px;
+  left: 16px;
+  background: rgba(22, 27, 34, 0.85);
+  backdrop-filter: blur(8px);
+  border: 1px solid #30363d;
+  border-radius: 8px;
+  padding: 14px 16px;
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 10;
+}
+
+.hud-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.label {
+  color: #8b949e;
+  font-weight: 700;
+}
+
+.badge {
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 11px;
+}
+
+.badge.connected {
+  background: rgba(0, 245, 212, 0.15);
+  color: #00f5d4;
+  border: 1px solid rgba(0, 245, 212, 0.4);
+}
+
+.badge.disconnected {
+  background: rgba(248, 81, 73, 0.15);
+  color: #ff7b72;
+  border: 1px solid rgba(248, 81, 73, 0.4);
+}
+
+.hint {
+  color: #8b949e;
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+button {
+  margin-top: 4px;
+  background: #21262d;
+  color: #c9d1d9;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+button:hover {
+  background: #30363d;
+}
